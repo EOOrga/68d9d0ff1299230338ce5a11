@@ -31,7 +31,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.clubtennisdevillejust.club_tennis_villejust_ops"
+        applicationId = "com.alf.osettaotlatin1036s"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
